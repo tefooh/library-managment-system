@@ -1,0 +1,30 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# IDE files
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+.vscode/
+.vs/
+
+# Documentation files (optional - remove if you want to include them)
+*.docx
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
